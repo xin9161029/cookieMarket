@@ -292,8 +292,8 @@ import { ref, reactive, computed, watch } from 'vue'
 import { useStore } from 'vuex'
 import { useRouter } from 'vue-router'
 import { Plus } from '@element-plus/icons-vue'
-import wechatImg from '@/images/wechat.jpg'
-import alipayImg from '@/images/alipay.jpg'
+import wechatImg from '../../../../red/radmin/src/images/wechat.jpg'
+import alipayImg from '../../../../red/radmin/src/images/alipay.jpg'
 
 const router = useRouter()
 const store = useStore()

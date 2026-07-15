@@ -212,10 +212,10 @@
  * 拼团组件 - Groupbuy.vue
  * 功能：展示拼团商品列表，支持用户选择成团人数并加入拼团，拼团成功后进行支付和配送选择
  */
-import { ref, reactive, computed, onMounted, watch } from 'vue'
+import {ref, reactive, computed, onMounted, watch} from 'vue'
 import axios from '../axios'
-import { useRouter } from 'vue-router'
-import { useStore } from 'vuex'
+import {useRouter} from 'vue-router'
+import {useStore} from 'vuex'
 import dayjs from 'dayjs'
 import wechatImg from '@/images/wechat.jpg'
 import alipayImg from '@/images/alipay.jpg'
