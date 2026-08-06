@@ -9,8 +9,9 @@ const store = useStore()
 
 const goodsList = ref([])
 
+//addToCart方法直接调用 Vuex：
 const addToCart = (goods) => {
-  store.commit('addToCart', goods)//调用...把整个商品对象传进去
+  store.commit('addToCart', goods)//把整个商品对象传给 store
   alert('您的蛋糕已在购物车等您~')
 }
 
@@ -118,6 +119,7 @@ onMounted(() => {
             <div class="goods-bottom">
               <span class="goods-price">¥{{ item.price }}</span>
               <button class="add-cart-btn" @click="addToCart(item)">加入购物车</button>
+<!--             点击时，整个商品对象 item 被传入（包含 id、name、price、description、image 等字段）。-->
             </div>
           </div>
         </div>

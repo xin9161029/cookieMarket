@@ -17,17 +17,20 @@ const store = createStore({
         addToCart(state, goods) {
             const exist = state.cartList.find(item => item.id === goods.id)
             if (exist) {
+                // 已存在
                 exist.count++
                 exist.totalPrice = (exist.price * exist.count).toFixed(2)
             } else {
+                // 不存在 → 新增一条购物车记录
                 state.cartList.push({
                     id: goods.id,
-                    goodsName: goods.name,
+                    goodsName: goods.name,  //name 映射成了 goodsName
                     price: goods.price,
                     count: 1,
                     totalPrice: goods.price.toFixed(2)
                 })
             }
+            //此时购物车数据保存在 state.cartList 和 localStorage 中。 然后购物车页面读取商品（GoodsCart.vue）
             localStorage.setItem('cartList', JSON.stringify(state.cartList))
         },
         // 修改购物车商品数量

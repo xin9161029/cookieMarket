@@ -1,38 +1,45 @@
+# ====== Maven/Java ======
 target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
 
-### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
-*.iws
+# ====== IDE ======
+.idea/
 *.iml
 *.ipr
-
-### Eclipse ###
-.apt_generated
-.classpath
-.factorypath
+*.iws
 .project
-.settings
-.springBeans
-.sts4-cache
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
+.classpath
+.settings/
 .vscode/
+*.swp
+*.swo
 
-### Mac OS ###
+# ====== Node / Frontend ======
+node_modules/
+cfront/dist/
+cadmin/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# ====== OS ======
 .DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ====== 敏感配置（重要！不要上传密码） ======
+src/main/resources/druid.properties
+# druid.properties.example 作为模板会上传
+
+# ====== 临时/编译 ======
+*.tmp
+*.temp
+out/
+build/
