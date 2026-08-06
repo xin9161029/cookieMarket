@@ -230,8 +230,8 @@ npm run serve
 
 | 端 | 地址 | 默认账号 |
 |----|------|----------|
-| 用户端 | http://localhost:8080 | 自行注册 |
-| 管理端 | http://localhost:8081 | admin / admin |
+| 用户端 | http://localhost:8081 | 自行注册 |
+| 管理端 | http://localhost:8082 | admin / admin |
 
 > 💡 前端默认通过 `http://localhost:8087/CookiesMarket` 访问后端 API，如后端端口不同，请修改 `cfront/src/axios.js` 和 `cadmin/src/axios.js` 中的 `baseURL`。
 
