@@ -239,15 +239,17 @@ npm run serve
 
 ## 📸 项目截图
 
-> 可在此处添加项目截图（建议放在 `docs/images/` 目录）
-
 | 用户端首页 | 蛋糕定制 |
 |-----------|---------|
-| ![首页](docs/images/home.png) | ![定制](docs/images/cake-custom.png) |
+| ![首页](docs/images/home.png) | ![蛋糕定制](docs/images/cake-custom.png) |
 
-| 订单详情 | 管理端订单管理 |
-|---------|--------------|
-| ![订单](docs/images/order-detail.png) | ![管理](docs/images/admin-order.png) |
+| 蛋糕拼团 | 我的订单 |
+|---------|---------|
+| ![拼团](docs/images/groupbuy.png) | ![订单](docs/images/order-list.png) |
+
+| 管理端-商品管理 | 管理端-订单管理 |
+|----------------|---------------|
+| ![商品管理](docs/images/admin-goods.png) | ![订单管理](docs/images/admin-order.png) |
 
 ---
 
