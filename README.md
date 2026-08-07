@@ -237,6 +237,16 @@ npm run serve
 
 ---
 
+## 🎬 演示视频
+
+点击下方图片观看完整项目演示视频（Bilibili）：
+
+[![项目演示视频](docs/images/home.png)](https://www.bilibili.com/video/BV1sTut6yEgX)
+
+> 📺 视频内容：用户端首页浏览 → 蛋糕定制实时计价 → 拼团购买 → 下单支付流程 → 订单详情进度追踪 → 管理端订单状态流转
+
+---
+
 ## 📸 项目截图
 
 | 用户端首页 | 蛋糕定制 |
